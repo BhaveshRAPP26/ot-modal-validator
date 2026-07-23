@@ -102,7 +102,7 @@ https://example3.com"""
 analyze = st.button(
     "Analyze OneTrust Modals",
     type="primary",
-    use_container_width=True
+    use_container_width=False
 )
 
 
